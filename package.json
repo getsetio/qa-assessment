@@ -1,0 +1,25 @@
+{
+  "name": "careaccess-sdet-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CareAccess SDET take-home assessment: a small patient portal app plus a Playwright test suite to extend.",
+  "scripts": {
+    "start": "node app/server.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.14.10",
+    "typescript": "^5.5.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>CareAccess Patient Portal - Patient Detail</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <h1>Patient Detail</h1>
+  <a href="/patients.html">Back to list</a>
+</header>
+<main>
+  <div id="detail-card">
+    <p><strong>Name:</strong> <span id="detail-name"></span></p>
+    <p><strong>Date of Birth:</strong> <span id="detail-dob"></span></p>
+    <p><strong>Coordinator:</strong> <span id="detail-coordinator"></span></p>
+    <p>
+      <strong>Status:</strong>
+      <select id="detail-status">
+        <option value="Active">Active</option>
+        <option value="Inactive">Inactive</option>
+      </select>
+      <button id="update-status-btn">Update Status</button>
+    </p>
+    <p id="update-confirmation" class="hidden">Status updated</p>
+  </div>
+</main>
+<script src="patient-detail.js"></script>
+</body>
+</html>

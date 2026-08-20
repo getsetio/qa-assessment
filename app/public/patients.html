@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>CareAccess Patient Portal - Patients</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <h1>CareAccess Patient Portal</h1>
+  <button id="logout-btn">Log out</button>
+</header>
+
+<main>
+  <div class="toolbar">
+    <input type="text" id="search-input" placeholder="Search patients by name" />
+    <button id="add-toggle-btn">+ Add Patient</button>
+  </div>
+
+  <form id="add-patient-form" class="add-form hidden">
+    <label for="new-name">Name
+      <input type="text" id="new-name" name="name" />
+    </label>
+
+    <label for="new-dob">Date of Birth
+      <input type="date" id="new-dob" name="dob" />
+    </label>
+
+    <label for="new-status">Status
+      <select id="new-status" name="status">
+        <option value="Active">Active</option>
+        <option value="Inactive">Inactive</option>
+      </select>
+    </label>
+
+    <button type="submit" id="save-patient-btn">Save Patient</button>
+    <button type="button" id="cancel-add-btn">Cancel</button>
+    <p id="add-error" class="error hidden" role="alert"></p>
+  </form>
+
+  <div id="loading" class="loading hidden">Loading patients...</div>
+  <div id="no-results" class="hidden">No patients found</div>
+
+  <table id="patients-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Date of Birth</th>
+        <th>Status</th>
+        <th>Coordinator</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="patients-body"></tbody>
+  </table>
+
+  <div id="toast" class="toast hidden"></div>
+</main>
+<script src="patients.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+name: Playwright Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # TODO: set up Node.js (use the version from package.json's "engines" field, or Node 20)
+
+      # TODO: install dependencies (npm ci)
+
+      # TODO: install Playwright browsers, including OS dependencies
+      #       (hint: npx playwright install --with-deps)
+
+      # TODO: run the Playwright test suite (npm test)
+
+      # TODO: upload the HTML report as a build artifact, even when tests fail
+      #       (hint: actions/upload-artifact, and `if: always()`)
