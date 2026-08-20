@@ -2,7 +2,7 @@
 
 Work through the tasks below in order — each one builds on the last. Commit as you go; you don't need to finish everything to submit (see [README.md](README.md) for submission instructions and the time budget). If you get stuck on one task, leave a short note in your PR/notes about what you tried and move on — partial progress with clear reasoning is valued over a rushed finish.
 
-All tasks are against the bundled "CareAccess Patient Portal" app (`app/`) unless stated otherwise. See the README for how to run the app and the test suite, and for test credentials.
+All tasks are against the bundled "CareHealth Patient Portal" app (`app/`) unless stated otherwise. See the README for how to run the app and the test suite, and for test credentials.
 
 ## Task 1 — Sanity check
 

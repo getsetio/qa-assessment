@@ -1,4 +1,4 @@
-# CareAccess SDET Assessment
+# CareHealth SDET Assessment
 
 Welcome! This repository contains a small sample web app (a patient portal) and a Playwright test suite for you to extend. It's designed to test real-world Playwright/E2E skills: locators and waiting strategies, form and dialog handling, debugging a broken test, structuring tests with the Page Object Model, mixing API calls with UI tests, and CI setup.
 
@@ -37,8 +37,8 @@ npm run report        # open the HTML report from the last run
 
 The app has one hardcoded user:
 
-- **Username:** `sdet@careaccess.com`
-- **Password:** `CareAccess123!`
+- **Username:** `sdet@carehealth.com`
+- **Password:** `CareHealth123!`
 
 ## Project structure
 

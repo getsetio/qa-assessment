@@ -10,8 +10,8 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-const VALID_USERNAME = 'sdet@careaccess.com';
-const VALID_PASSWORD = 'CareAccess123!';
+const VALID_USERNAME = 'sdet@carehealth.com';
+const VALID_PASSWORD = 'CareHealth123!';
 
 const sessions = new Map();
 
@@ -94,5 +94,5 @@ app.delete('/api/patients/:id', requireAuth, (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`CareAccess test app running at http://localhost:${PORT}`);
+  console.log(`CareHealth test app running at http://localhost:${PORT}`);
 });

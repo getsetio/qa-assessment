@@ -1,8 +1,8 @@
 {
-  "name": "careaccess-sdet-assessment",
+  "name": "carehealth-sdet-assessment",
   "version": "1.0.0",
   "private": true,
-  "description": "CareAccess SDET take-home assessment: a small patient portal app plus a Playwright test suite to extend.",
+  "description": "CareHealth SDET take-home assessment: a small patient portal app plus a Playwright test suite to extend.",
   "scripts": {
     "start": "node app/server.js",
     "test": "playwright test",
