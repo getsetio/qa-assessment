@@ -66,3 +66,22 @@ Pick one:
 - Add a test for the patient detail page's status update (`PATCH /api/patients/:id`).
 - Add a `data-testid` convention to the app's HTML and migrate your locators to use it — briefly note why you would or wouldn't do this on a real project.
 - Identify one thing about this app or test setup you'd flag in a real code review, and write it up in a couple of sentences.
+
+## Bonus: Algorithm exercises (optional)
+
+This is separate from the app and the core time budget above — only attempt it if
+you finish Tasks 1–9 with time to spare. It's four small, independent pure-logic
+exercises (no browser, no app) that mirror utility functions that come up a lot in
+real test automation: comparing data, deduping/grouping records, parsing fixture
+data, and retry/polling logic.
+
+The stubs live in `algorithms/` (see `algorithms/README.md`) and run on a separate
+test runner, Vitest — not Playwright:
+
+```bash
+npm run test:algo
+```
+
+Implement any subset of `algorithms/diff.ts`, `algorithms/collections.ts`,
+`algorithms/parse.ts`, and `algorithms/retry.ts`. Each has a pre-written test file
+(don't edit those) that passes once your implementation is correct.

@@ -1,6 +1,6 @@
 # CareHealth SDET Assessment
 
-Welcome! This repository contains a small sample web app (a patient portal) and a Playwright test suite for you to extend. It's designed to test real-world Playwright/E2E skills: locators and waiting strategies, form and dialog handling, debugging a broken test, structuring tests with the Page Object Model, mixing API calls with UI tests, and CI setup.
+Welcome! This repository contains a small sample web app (a patient portal) and a Playwright test suite for you to extend. It's designed to test real-world Playwright/E2E skills: locators and waiting strategies, form and dialog handling, debugging a broken test, structuring tests with the Page Object Model, mixing API calls with UI tests, and CI setup. There's also an optional bonus section of pure-logic algorithm exercises if you finish early.
 
 Your task list is in [TASKS.md](TASKS.md) — read that next.
 
@@ -31,6 +31,7 @@ npm run start        # run the app on its own, at http://localhost:4310
 npm run test:ui       # open Playwright's UI mode
 npm run test:headed   # run tests in a visible browser
 npm run report        # open the HTML report from the last run
+npm run test:algo     # run the optional algorithm exercises (see below)
 ```
 
 ## Test credentials
@@ -47,6 +48,7 @@ app/                     the sample app under test (Express server + static fron
 tests/examples/          a working reference test — read-only
 tests/broken/            a failing test you'll fix in Task 6
 tests/                   add your own specs and page objects here
+algorithms/              optional bonus algorithm exercises (see TASKS.md)
 .github/workflows/       CI workflow stub you'll complete in Task 9
 TASKS.md                 your task list
 ```
