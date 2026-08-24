@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { retry } from './retry';
+import { retry } from './retry.js';
 
 describe('retry', () => {
   it('resolves immediately if the first attempt succeeds', async () => {

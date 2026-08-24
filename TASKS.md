@@ -71,9 +71,9 @@ Pick one:
 
 This is separate from the app and the core time budget above — only attempt it if
 you finish Tasks 1–9 with time to spare. It's four small, independent pure-logic
-exercises (no browser, no app) that mirror utility functions that come up a lot in
-real test automation: comparing data, deduping/grouping records, parsing fixture
-data, and retry/polling logic.
+exercises in plain JavaScript (no TypeScript, no browser, no app) that mirror
+utility functions that come up a lot in real test automation: comparing data,
+deduping/grouping records, parsing fixture data, and retry/polling logic.
 
 The stubs live in `algorithms/` (see `algorithms/README.md`) and run on a separate
 test runner, Vitest — not Playwright:
@@ -82,6 +82,6 @@ test runner, Vitest — not Playwright:
 npm run test:algo
 ```
 
-Implement any subset of `algorithms/diff.ts`, `algorithms/collections.ts`,
-`algorithms/parse.ts`, and `algorithms/retry.ts`. Each has a pre-written test file
+Implement any subset of `algorithms/diff.js`, `algorithms/collections.js`,
+`algorithms/parse.js`, and `algorithms/retry.js`. Each has a pre-written test file
 (don't edit those) that passes once your implementation is correct.

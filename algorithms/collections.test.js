@@ -1,18 +1,13 @@
 import { describe, it, expect } from 'vitest';
-import { dedupeBy, groupBy, differenceBy } from './collections';
+import { dedupeBy, groupBy, differenceBy } from './collections.js';
 
-interface Patient {
-  id: string;
-  name: string;
-}
-
-const alice: Patient = { id: '1', name: 'Alice Nguyen' };
-const bob: Patient = { id: '2', name: 'Bob Smith' };
-const carol: Patient = { id: '3', name: 'Carol Diaz' };
+const alice = { id: '1', name: 'Alice Nguyen' };
+const bob = { id: '2', name: 'Bob Smith' };
+const carol = { id: '3', name: 'Carol Diaz' };
 
 describe('dedupeBy', () => {
   it('removes duplicates by key, keeping the first occurrence', () => {
-    const aliceAgain: Patient = { id: '1', name: 'Alice N. (dup)' };
+    const aliceAgain = { id: '1', name: 'Alice N. (dup)' };
     const result = dedupeBy([alice, bob, aliceAgain], (p) => p.id);
     expect(result).toEqual([alice, bob]);
   });
@@ -23,7 +18,7 @@ describe('dedupeBy', () => {
   });
 
   it('returns an empty array for empty input', () => {
-    expect(dedupeBy<Patient>([], (p) => p.id)).toEqual([]);
+    expect(dedupeBy([], (p) => p.id)).toEqual([]);
   });
 });
 
@@ -45,7 +40,7 @@ describe('groupBy', () => {
   });
 
   it('returns an empty object for empty input', () => {
-    expect(groupBy<Patient>([], (p) => p.id)).toEqual({});
+    expect(groupBy([], (p) => p.id)).toEqual({});
   });
 });
 

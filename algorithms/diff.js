@@ -13,13 +13,9 @@
 // - `path` should describe where the difference is, e.g. "status", "patients[1].status",
 //   or "" for a top-level scalar mismatch.
 // - Return `[]` if the two values are equivalent.
+//
+// Each difference should look like: { path: string, expected: unknown, actual: unknown }
 
-export interface Difference {
-  path: string;
-  expected: unknown;
-  actual: unknown;
-}
-
-export function diffObjects(expected: unknown, actual: unknown): Difference[] {
+export function diffObjects(expected, actual) {
   throw new Error('Not implemented');
 }

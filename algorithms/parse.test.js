@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parseCsv } from './parse';
+import { parseCsv } from './parse.js';
 
 describe('parseCsv', () => {
   it('parses a header row and data rows into records', () => {

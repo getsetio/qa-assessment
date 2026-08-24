@@ -13,6 +13,6 @@
 // - You do not need to handle quoted fields or commas inside values — plain
 //   comma-splitting is fine.
 
-export function parseCsv(input: string): Record<string, string>[] {
+export function parseCsv(input) {
   throw new Error('Not implemented');
 }

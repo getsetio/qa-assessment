@@ -5,12 +5,9 @@
 // error from the *last* attempt. If any attempt succeeds, resolve with its value
 // immediately (don't wait out remaining attempts). This is the same shape of logic
 // that underlies Playwright's own auto-waiting/polling.
+//
+// options: { attempts: number, delayMs: number }
 
-export interface RetryOptions {
-  attempts: number;
-  delayMs: number;
-}
-
-export function retry<T>(fn: () => Promise<T>, options: RetryOptions): Promise<T> {
+export function retry(fn, options) {
   throw new Error('Not implemented');
 }

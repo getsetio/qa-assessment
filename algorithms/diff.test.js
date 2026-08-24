@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
-import { diffObjects } from './diff';
+import { diffObjects } from './diff.js';
 
-function byPath(diffs: { path: string }[], path: string) {
+function byPath(diffs, path) {
   return diffs.find((d) => d.path === path);
 }
 
